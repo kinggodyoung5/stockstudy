@@ -2,10 +2,10 @@
  "summary": {
   "run": "2026-11-19",
   "until": "2026-11-18",
-  "appended": 115,
-  "unchanged": 1,
+  "appended": 116,
+  "unchanged": 0,
   "stopped": 5,
-  "barsAdded": 6319,
+  "barsAdded": 6373,
   "added": 38,
   "addedQuarantined": 9
  },
@@ -17,7 +17,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 29,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 38,
    "nonTradingRemoved": 0
   },
   {
@@ -25,7 +26,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 43,
    "nonTradingRemoved": 0
   },
   {
@@ -33,7 +35,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 22,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 40,
    "nonTradingRemoved": 0
   },
   {
@@ -41,15 +44,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 38,
-   "nonTradingRemoved": 0
-  },
-  {
-   "ticker": "207940.KS",
-   "from": "2026-08-31",
-   "to": "2026-11-18",
-   "added": 54,
-   "corrections": 0,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 38,
    "nonTradingRemoved": 0
   },
   {
@@ -57,7 +53,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 31,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 39,
    "nonTradingRemoved": 0
   },
   {
@@ -65,7 +62,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 7,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 42,
    "nonTradingRemoved": 0
   },
   {
@@ -73,7 +71,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 42,
    "nonTradingRemoved": 0
   },
   {
@@ -81,7 +80,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 42,
    "nonTradingRemoved": 0
   },
   {
@@ -89,7 +89,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 42,
    "nonTradingRemoved": 0
   },
   {
@@ -97,7 +98,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 30,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 41,
    "nonTradingRemoved": 0
   },
   {
@@ -105,7 +107,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 7,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 43,
    "nonTradingRemoved": 0
   },
   {
@@ -113,7 +116,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 27,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 39,
    "nonTradingRemoved": 0
   },
   {
@@ -121,7 +125,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 7,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 42,
    "nonTradingRemoved": 0
   },
   {
@@ -129,7 +134,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 27,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 41,
    "nonTradingRemoved": 0
   },
   {
@@ -137,7 +143,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 39,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 40,
    "nonTradingRemoved": 0
   },
   {
@@ -145,7 +152,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 42,
    "nonTradingRemoved": 0
   },
   {
@@ -153,7 +161,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 43,
    "nonTradingRemoved": 0
   },
   {
@@ -161,7 +170,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 19,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 39,
    "nonTradingRemoved": 0
   },
   {
@@ -169,7 +179,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 42,
    "nonTradingRemoved": 0
   },
   {
@@ -177,7 +188,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 29,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 40,
    "nonTradingRemoved": 0
   },
   {
@@ -185,7 +197,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 34,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 36,
    "nonTradingRemoved": 0
   },
   {
@@ -193,7 +206,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 18,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 39,
    "nonTradingRemoved": 0
   },
   {
@@ -201,7 +215,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 7,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 42,
    "nonTradingRemoved": 0
   },
   {
@@ -209,7 +224,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 44,
    "nonTradingRemoved": 0
   },
   {
@@ -217,7 +233,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 31,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 35,
    "nonTradingRemoved": 0
   },
   {
@@ -225,7 +242,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 36,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 38,
    "nonTradingRemoved": 0
   },
   {
@@ -233,7 +251,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 43,
    "nonTradingRemoved": 0
   },
   {
@@ -241,7 +260,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 24,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 39,
    "nonTradingRemoved": 0
   },
   {
@@ -249,7 +269,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 17,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 40,
    "nonTradingRemoved": 0
   },
   {
@@ -257,15 +278,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 28,
-   "nonTradingRemoved": 0
-  },
-  {
-   "ticker": "247540.KQ",
-   "from": "2026-08-31",
-   "to": "2026-11-18",
-   "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 40,
    "nonTradingRemoved": 0
   },
   {
@@ -273,7 +287,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 43,
    "nonTradingRemoved": 0
   },
   {
@@ -281,7 +296,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 17,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 36,
    "nonTradingRemoved": 0
   },
   {
@@ -289,7 +305,17 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 41,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "112040.KQ",
+   "from": "2026-08-31",
+   "to": "2026-11-18",
+   "added": 54,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 42,
    "nonTradingRemoved": 0
   },
   {
@@ -297,7 +323,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 42,
    "nonTradingRemoved": 0
   },
   {
@@ -305,7 +332,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 40,
    "nonTradingRemoved": 0
   },
   {
@@ -313,7 +341,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 43,
    "nonTradingRemoved": 0
   },
   {
@@ -321,7 +350,8 @@
    "from": "2026-08-28",
    "to": "2026-11-18",
    "added": 55,
-   "corrections": 27,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 35,
    "nonTradingRemoved": 0
   },
   {
@@ -479,7 +509,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 31,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 39,
    "nonTradingRemoved": 0
   },
   {
@@ -487,7 +518,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 12,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 40,
    "nonTradingRemoved": 0
   },
   {
@@ -495,7 +527,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 19,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 40,
    "nonTradingRemoved": 0
   },
   {
@@ -503,7 +536,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 43,
    "nonTradingRemoved": 0
   },
   {
@@ -511,7 +545,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 42,
    "nonTradingRemoved": 0
   },
   {
@@ -519,7 +554,17 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 43,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "063080.KQ",
+   "from": "2026-08-31",
+   "to": "2026-11-18",
+   "added": 54,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 42,
    "nonTradingRemoved": 0
   },
   {
@@ -527,7 +572,17 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 42,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "060250.KQ",
+   "from": "2026-08-31",
+   "to": "2026-11-18",
+   "added": 54,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 42,
    "nonTradingRemoved": 0
   },
   {
@@ -535,7 +590,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 36,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 41,
    "nonTradingRemoved": 0
   },
   {
@@ -543,7 +599,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 19,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 39,
    "nonTradingRemoved": 0
   },
   {
@@ -551,7 +608,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 43,
    "nonTradingRemoved": 0
   },
   {
@@ -559,7 +617,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 19,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 41,
    "nonTradingRemoved": 0
   },
   {
@@ -567,7 +626,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 29,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 40,
    "nonTradingRemoved": 0
   },
   {
@@ -575,7 +635,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 35,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 37,
    "nonTradingRemoved": 0
   },
   {
@@ -583,7 +644,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 29,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 37,
    "nonTradingRemoved": 0
   },
   {
@@ -591,7 +653,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 42,
    "nonTradingRemoved": 0
   },
   {
@@ -599,7 +662,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 40,
    "nonTradingRemoved": 0
   },
   {
@@ -607,7 +671,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 14,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 41,
    "nonTradingRemoved": 0
   },
   {
@@ -615,7 +680,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 43,
    "nonTradingRemoved": 0
   },
   {
@@ -623,7 +689,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 34,
    "nonTradingRemoved": 0
   },
   {
@@ -631,7 +698,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 7,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 42,
    "nonTradingRemoved": 0
   },
   {
@@ -639,7 +707,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 43,
    "nonTradingRemoved": 0
   },
   {
@@ -647,7 +716,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 43,
    "nonTradingRemoved": 0
   },
   {
@@ -655,7 +725,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 44,
    "nonTradingRemoved": 0
   },
   {
@@ -663,7 +734,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 43,
    "nonTradingRemoved": 0
   },
   {
@@ -671,7 +743,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 13,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 39,
    "nonTradingRemoved": 0
   },
   {
@@ -679,7 +752,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 43,
    "nonTradingRemoved": 0
   },
   {
@@ -687,7 +761,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 41,
    "nonTradingRemoved": 0
   },
   {
@@ -695,7 +770,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 18,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 38,
    "nonTradingRemoved": 0
   },
   {
@@ -703,7 +779,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 41,
    "nonTradingRemoved": 0
   },
   {
@@ -711,7 +788,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 41,
    "nonTradingRemoved": 0
   },
   {
@@ -719,7 +797,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 7,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 42,
    "nonTradingRemoved": 0
   },
   {
@@ -727,7 +806,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 37,
    "nonTradingRemoved": 0
   },
   {
@@ -735,7 +815,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 39,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 39,
    "nonTradingRemoved": 0
   },
   {
@@ -743,7 +824,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 18,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 41,
    "nonTradingRemoved": 0
   },
   {
@@ -751,7 +833,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 7,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 42,
    "nonTradingRemoved": 0
   },
   {
@@ -759,7 +842,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 43,
    "nonTradingRemoved": 0
   },
   {
@@ -767,7 +851,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 43,
    "nonTradingRemoved": 0
   },
   {
@@ -775,7 +860,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 44,
    "nonTradingRemoved": 0
   },
   {
@@ -783,7 +869,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 26,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 39,
    "nonTradingRemoved": 0
   },
   {
@@ -791,7 +878,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 19,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 37,
    "nonTradingRemoved": 0
   },
   {
@@ -799,7 +887,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 36,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 36,
    "nonTradingRemoved": 0
   },
   {
@@ -807,7 +896,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 43,
    "nonTradingRemoved": 0
   },
   {
@@ -815,7 +905,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 21,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 40,
    "nonTradingRemoved": 0
   },
   {
@@ -823,7 +914,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 42,
    "nonTradingRemoved": 0
   },
   {
@@ -831,7 +923,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 8,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 40,
    "nonTradingRemoved": 0
   },
   {
@@ -839,7 +932,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 38,
    "nonTradingRemoved": 0
   },
   {
@@ -847,7 +941,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 40,
    "nonTradingRemoved": 0
   },
   {
@@ -855,7 +950,8 @@
    "from": "2026-08-31",
    "to": "2026-11-18",
    "added": 54,
-   "corrections": 26,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 39,
    "nonTradingRemoved": 0
   },
   {
@@ -877,33 +973,31 @@
    "added": 58
   }
  ],
- "unchanged": [
-  "073640.KQ"
- ],
+ "unchanged": [],
  "stopped": [
   {
-   "ticker": "112040.KQ",
-   "name": "위메이드",
+   "ticker": "207940.KS",
+   "name": "삼성바이오로직스",
    "baseTo": "2026-08-28",
-   "reason": "새 구간 대조 실패: 2026-11-09 공급자 가격 불일치: 당일 일치 필드 부족"
+   "reason": "겹치는 기존 봉이 Naver 응답과 다름 (2026-07-02). 과거 조정이 바뀌었거나 저장값이 공식 종가와 다름"
   },
   {
-   "ticker": "063080.KQ",
-   "name": "컴투스홀딩스",
+   "ticker": "247540.KQ",
+   "name": "에코프로비엠",
    "baseTo": "2026-08-28",
-   "reason": "새 구간 대조 실패: 2026-11-16 공급자 가격 불일치: 당일 일치 필드 부족; 2026-11-17 공급자 가격 불일치: 당일 일치 필드 부족"
-  },
-  {
-   "ticker": "060250.KQ",
-   "name": "NHN KCP",
-   "baseTo": "2026-08-28",
-   "reason": "새 구간 대조 실패: 2026-11-16 공급자 가격 불일치: 당일 일치 필드 부족"
+   "reason": "겹치는 기존 봉이 Naver 응답과 다름 (2026-07-02). 과거 조정이 바뀌었거나 저장값이 공식 종가와 다름"
   },
   {
    "ticker": "196170.KQ",
    "name": "알테오젠",
    "baseTo": "2026-08-28",
    "reason": "겹치는 구간 뒤 분할 2026-08-05: 과거 가격 전체가 바뀌므로 사람이 판단"
+  },
+  {
+   "ticker": "073640.KQ",
+   "name": "테크윙",
+   "baseTo": "2024-03-19",
+   "reason": "겹치는 기존 봉 2024-01-19 이 Naver 응답에 없음"
   },
   {
    "ticker": "^KQ11",
@@ -1185,8 +1279,8 @@
    "ticker": "032830.KS",
    "name": "삼성생명",
    "from": "2015-01-02",
-   "to": "2026-11-18",
-   "count": 2915,
+   "to": "2026-08-28",
+   "count": 2861,
    "issues": 0,
    "sourceConcerns": 1
   },
@@ -1194,8 +1288,8 @@
    "ticker": "000100.KS",
    "name": "유한양행",
    "from": "2015-01-02",
-   "to": "2026-11-18",
-   "count": 2910,
+   "to": "2026-08-28",
+   "count": 2856,
    "issues": 1,
    "sourceConcerns": 4
   },
@@ -1203,8 +1297,8 @@
    "ticker": "128940.KS",
    "name": "한미약품",
    "from": "2015-01-02",
-   "to": "2026-11-18",
-   "count": 2913,
+   "to": "2026-08-28",
+   "count": 2859,
    "issues": 0,
    "sourceConcerns": 5
   },
@@ -1212,8 +1306,8 @@
    "ticker": "023530.KS",
    "name": "롯데쇼핑",
    "from": "2015-01-02",
-   "to": "2026-11-18",
-   "count": 2898,
+   "to": "2026-08-28",
+   "count": 2844,
    "issues": 0,
    "sourceConcerns": 2
   },
@@ -1221,8 +1315,8 @@
    "ticker": "006800.KS",
    "name": "미래에셋증권",
    "from": "2015-01-02",
-   "to": "2026-11-18",
-   "count": 2915,
+   "to": "2026-08-28",
+   "count": 2861,
    "issues": 1,
    "sourceConcerns": 1
   },
@@ -1230,8 +1324,8 @@
    "ticker": "001040.KS",
    "name": "CJ",
    "from": "2015-01-02",
-   "to": "2026-11-18",
-   "count": 2915,
+   "to": "2026-08-28",
+   "count": 2861,
    "issues": 0,
    "sourceConcerns": 1
   },
@@ -1239,8 +1333,8 @@
    "ticker": "028300.KQ",
    "name": "HLB",
    "from": "2015-01-02",
-   "to": "2026-11-18",
-   "count": 2913,
+   "to": "2026-08-28",
+   "count": 2859,
    "issues": 4,
    "sourceConcerns": 8
   },
@@ -1248,8 +1342,8 @@
    "ticker": "039200.KQ",
    "name": "오스코텍",
    "from": "2015-01-02",
-   "to": "2026-11-18",
-   "count": 2915,
+   "to": "2026-08-28",
+   "count": 2861,
    "issues": 0,
    "sourceConcerns": 1
   },
@@ -1257,8 +1351,8 @@
    "ticker": "067310.KQ",
    "name": "하나마이크론",
    "from": "2015-01-02",
-   "to": "2026-11-18",
-   "count": 2913,
+   "to": "2026-08-28",
+   "count": 2859,
    "issues": 1,
    "sourceConcerns": 4
   }

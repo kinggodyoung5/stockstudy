@@ -1,0 +1,12 @@
+{
+  "provider": "yahoo",
+  "ticker": "WMT",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/WMT?period1=1787702400&period2=1797984000&interval=1d&events=splits%2Cdiv&includeAdjustedClose=true",
+  "retrievedAt": "2026-12-22T02:16:09.347Z",
+  "requestedFrom": "2026-08-26",
+  "requestedTo": "2026-12-22",
+  "bytes": 10294,
+  "sha256": "78d59a53170c914ac0bc6b03e1b965af4c24c3fe8055d7ab15fb5ea2f79c9970",
+  "rawFile": "yahoo-WMT-2026-08-26-2026-12-22.txt.gz",
+  "contentType": "application/json;charset=utf-8"
+}

@@ -1,0 +1,12 @@
+{
+  "provider": "yahoo",
+  "ticker": "VZ",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/VZ?period1=1787702400&period2=1797984000&interval=1d&events=splits%2Cdiv&includeAdjustedClose=true",
+  "retrievedAt": "2026-12-22T02:16:12.655Z",
+  "requestedFrom": "2026-08-26",
+  "requestedTo": "2026-12-22",
+  "bytes": 10117,
+  "sha256": "bbaba3c5bba36ccc72445c2e00508f202b2ce8203f7d9543c7c596a2e2d28cb3",
+  "rawFile": "yahoo-VZ-2026-08-26-2026-12-22.txt.gz",
+  "contentType": "application/json;charset=utf-8"
+}

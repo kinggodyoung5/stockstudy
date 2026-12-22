@@ -1,0 +1,12 @@
+{
+  "provider": "yahoo",
+  "ticker": "^GSPC",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1787702400&period2=1797984000&interval=1d&events=splits%2Cdiv&includeAdjustedClose=true",
+  "retrievedAt": "2026-12-22T02:17:40.241Z",
+  "requestedFrom": "2026-08-26",
+  "requestedTo": "2026-12-22",
+  "bytes": 9581,
+  "sha256": "dfe0360c2f92b2e162d4a06ec424a678baadbfcaace2ba91866e0743303d2f3a",
+  "rawFile": "yahoo-_GSPC-2026-08-26-2026-12-22.txt.gz",
+  "contentType": "application/json;charset=utf-8"
+}

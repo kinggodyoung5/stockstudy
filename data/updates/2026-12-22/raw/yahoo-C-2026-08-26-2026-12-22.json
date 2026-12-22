@@ -1,0 +1,12 @@
+{
+  "provider": "yahoo",
+  "ticker": "C",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/C?period1=1787702400&period2=1797984000&interval=1d&events=splits%2Cdiv&includeAdjustedClose=true",
+  "retrievedAt": "2026-12-22T02:16:11.066Z",
+  "requestedFrom": "2026-08-26",
+  "requestedTo": "2026-12-22",
+  "bytes": 10246,
+  "sha256": "8f33816cd54f60860408f13f7abbf5dc6d1613150d48fb8c2edfa839992feeb2",
+  "rawFile": "yahoo-C-2026-08-26-2026-12-22.txt.gz",
+  "contentType": "application/json;charset=utf-8"
+}

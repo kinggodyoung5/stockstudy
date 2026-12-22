@@ -37,10 +37,27 @@ test('갱신 기록을 지우면 덧붙이기 전 파일과 바이트 단위로 
   const base = stripUpdates(raw), u = raw.updates[0];
   assert.equal(base.candles.length, u.baseCount);
   assert.equal(base.candles.at(-1)[0], u.baseTo);
-  assert.equal(raw.candles.length, u.baseCount + u.added);
+  // 갱신은 순서대로 쌓인다. 각 갱신은 앞 갱신의 끝에서 이어진다.
+  assert.equal(raw.candles.length, u.baseCount + raw.updates.reduce((a, x) => a + x.added, 0));
+  raw.updates.forEach((x, k) => { if (k) { assert.equal(x.baseTo, raw.updates[k - 1].to); assert.ok(x.baseCount > raw.updates[k - 1].baseCount); } });
   assert.equal('updates' in base, false);
   assert.deepEqual(Object.keys(base), Object.keys(raw).filter((k) => k !== 'updates'));
   // 덧붙인 봉은 마지막 날 뒤이고 날짜 순서대로다.
   const s = expandStock(raw);
   for (let i = 1; i < s.candles.length; i++) assert.ok(s.candles[i].date > s.candles[i - 1].date);
+});
+
+test('국내 덧붙이기: 새 봉은 Naver(공식 종가) 값을 쓰고, Yahoo 종가가 달라도 거래량과 가격 하나가 맞으면 덧붙인다', () => {
+  const f = fixture();
+  for (const c of f.yahoo.candles) if (c.date > day(59)) c.close = c.close - 37;
+  const r = appendStock(f.base, f.yahoo, f.naver, day(69));
+  assert.equal(r.status, 'ok');
+  assert.deepEqual(r.added.map((c) => c.close), f.naver.slice(60).map((c) => c.close));
+  assert.equal(r.detail.yahooCloseDiffers, 10);
+  // 거래량이 다르면 같은 날로 보지 않는다.
+  const g = fixture(); g.yahoo.candles[64].volume += 5000;
+  assert.match(appendStock(g.base, g.yahoo, g.naver, day(69)).reason, /대조 실패/);
+  // 저장된 겹치는 봉이 Naver 와 다르면 멈춘다(저장값 또는 과거 조정 문제).
+  const h = fixture(); h.base.candles[50] = { ...h.base.candles[50], close: h.base.candles[50].close + 1 };
+  assert.match(appendStock(h.base, h.yahoo, h.naver, day(69)).reason, /Naver 응답과 다름/);
 });

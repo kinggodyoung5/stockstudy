@@ -1,0 +1,12 @@
+{
+  "provider": "yahoo",
+  "ticker": "LYFT",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/LYFT?period1=1787702400&period2=1797984000&interval=1d&events=splits%2Cdiv&includeAdjustedClose=true",
+  "retrievedAt": "2026-12-22T02:16:15.034Z",
+  "requestedFrom": "2026-08-26",
+  "requestedTo": "2026-12-22",
+  "bytes": 10206,
+  "sha256": "b79a218b4cc5f7f00481a355030ce9bf6104e70cb00152cc252a4fb2533b219d",
+  "rawFile": "yahoo-LYFT-2026-08-26-2026-12-22.txt.gz",
+  "contentType": "application/json;charset=utf-8"
+}

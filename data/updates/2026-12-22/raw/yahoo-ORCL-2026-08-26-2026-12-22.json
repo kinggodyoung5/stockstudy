@@ -1,0 +1,12 @@
+{
+  "provider": "yahoo",
+  "ticker": "ORCL",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/ORCL?period1=1787702400&period2=1797984000&interval=1d&events=splits%2Cdiv&includeAdjustedClose=true",
+  "retrievedAt": "2026-12-22T02:16:12.100Z",
+  "requestedFrom": "2026-08-26",
+  "requestedTo": "2026-12-22",
+  "bytes": 10127,
+  "sha256": "abd6b3843f28a91e1ef138b871e5779ac10f3d8a23fd236a5def83d3871e2094",
+  "rawFile": "yahoo-ORCL-2026-08-26-2026-12-22.txt.gz",
+  "contentType": "application/json;charset=utf-8"
+}

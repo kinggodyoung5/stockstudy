@@ -1,0 +1,12 @@
+{
+  "provider": "yahoo",
+  "ticker": "QCOM",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/QCOM?period1=1787702400&period2=1797984000&interval=1d&events=splits%2Cdiv&includeAdjustedClose=true",
+  "retrievedAt": "2026-12-22T02:15:59.954Z",
+  "requestedFrom": "2026-08-26",
+  "requestedTo": "2026-12-22",
+  "bytes": 10324,
+  "sha256": "88cb017ba9aea8a5c37b792cdeb2f9ee7a88661dc1879ba93d5aa2fce696788c",
+  "rawFile": "yahoo-QCOM-2026-08-26-2026-12-22.txt.gz",
+  "contentType": "application/json;charset=utf-8"
+}

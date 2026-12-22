@@ -1,0 +1,12 @@
+{
+  "provider": "yahoo",
+  "ticker": "139480.KS",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/139480.KS?period1=1787270400&period2=1797984000&interval=1d&events=splits%2Cdiv&includeAdjustedClose=true",
+  "retrievedAt": "2026-12-22T02:17:01.258Z",
+  "requestedFrom": "2026-08-21",
+  "requestedTo": "2026-12-22",
+  "bytes": 6027,
+  "sha256": "85b8b4f5a2aa25cbec8ba87d6127eb0e2758fac2ac9d9a4c4c208effc57cd9cd",
+  "rawFile": "yahoo-139480.KS-2026-08-21-2026-12-22.txt.gz",
+  "contentType": "application/json;charset=utf-8"
+}

@@ -1,0 +1,12 @@
+{
+  "provider": "yahoo",
+  "ticker": "073640.KQ",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/073640.KQ?period1=1702944000&period2=1797984000&interval=1d&events=splits%2Cdiv&includeAdjustedClose=true",
+  "retrievedAt": "2026-12-22T02:16:44.517Z",
+  "requestedFrom": "2023-12-19",
+  "requestedTo": "2026-12-22",
+  "bytes": 33185,
+  "sha256": "43c6b9b1b4183098d6039a913ab4fac40677607a6a192f391d083e5f775b60b2",
+  "rawFile": "yahoo-073640.KQ-2023-12-19-2026-12-22.txt.gz",
+  "contentType": "application/json;charset=utf-8"
+}

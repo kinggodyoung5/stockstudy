@@ -1,0 +1,12 @@
+{
+  "provider": "yahoo",
+  "ticker": "META",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/META?period1=1787702400&period2=1797984000&interval=1d&events=splits%2Cdiv&includeAdjustedClose=true",
+  "retrievedAt": "2026-12-22T02:15:57.866Z",
+  "requestedFrom": "2026-08-26",
+  "requestedTo": "2026-12-22",
+  "bytes": 9864,
+  "sha256": "ed1f603f21fe9f604104283d4c19cf13e0d4ea707ffce9217e87219122a00e58",
+  "rawFile": "yahoo-META-2026-08-26-2026-12-22.txt.gz",
+  "contentType": "application/json;charset=utf-8"
+}

@@ -1,0 +1,12 @@
+{
+  "provider": "yahoo",
+  "ticker": "BABA",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/BABA?period1=1787702400&period2=1797984000&interval=1d&events=splits%2Cdiv&includeAdjustedClose=true",
+  "retrievedAt": "2026-12-22T02:16:22.850Z",
+  "requestedFrom": "2026-08-26",
+  "requestedTo": "2026-12-22",
+  "bytes": 10046,
+  "sha256": "13c146da6de3a078b89866131250317091c776803446f500bcea32390b4ac081",
+  "rawFile": "yahoo-BABA-2026-08-26-2026-12-22.txt.gz",
+  "contentType": "application/json;charset=utf-8"
+}

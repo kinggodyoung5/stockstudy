@@ -1,0 +1,12 @@
+{
+  "provider": "naver",
+  "ticker": "009150.KS",
+  "url": "https://api.finance.naver.com/siseJson.naver?symbol=009150&requestType=1&startTime=20260821&endTime=20261222&timeframe=day",
+  "retrievedAt": "2026-12-22T02:15:28.480Z",
+  "requestedFrom": "2026-08-21",
+  "requestedTo": "2026-12-22",
+  "bytes": 5695,
+  "sha256": "66fe0dab0e5eb665923f7aaf47282af4f916700426beecc5f576174f65f8236e",
+  "rawFile": "naver-009150.KS-2026-08-21-2026-12-22.txt.gz",
+  "contentType": "application/json;charset=utf-8"
+}

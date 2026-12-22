@@ -1,0 +1,12 @@
+{
+  "provider": "yahoo",
+  "ticker": "IBM",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/IBM?period1=1787702400&period2=1797984000&interval=1d&events=splits%2Cdiv&includeAdjustedClose=true",
+  "retrievedAt": "2026-12-22T02:16:08.815Z",
+  "requestedFrom": "2026-08-26",
+  "requestedTo": "2026-12-22",
+  "bytes": 10031,
+  "sha256": "6841d441c3ad91b92c44a67c595d5f68ba30c1269be46eee2af41de9c23df53e",
+  "rawFile": "yahoo-IBM-2026-08-26-2026-12-22.txt.gz",
+  "contentType": "application/json;charset=utf-8"
+}

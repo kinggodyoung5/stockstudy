@@ -1,0 +1,12 @@
+{
+  "provider": "yahoo",
+  "ticker": "UBER",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/UBER?period1=1787702400&period2=1797984000&interval=1d&events=splits%2Cdiv&includeAdjustedClose=true",
+  "retrievedAt": "2026-12-22T02:16:13.742Z",
+  "requestedFrom": "2026-08-26",
+  "requestedTo": "2026-12-22",
+  "bytes": 9871,
+  "sha256": "56ee2ab83edd5b3ec440e876d5e0bba9b5f330f4601a45f6731d6dc8c6225a93",
+  "rawFile": "yahoo-UBER-2026-08-26-2026-12-22.txt.gz",
+  "contentType": "application/json;charset=utf-8"
+}

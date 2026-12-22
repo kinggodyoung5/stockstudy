@@ -1,0 +1,12 @@
+{
+  "provider": "yahoo",
+  "ticker": "SNAP",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/SNAP?period1=1787702400&period2=1797984000&interval=1d&events=splits%2Cdiv&includeAdjustedClose=true",
+  "retrievedAt": "2026-12-22T02:16:08.202Z",
+  "requestedFrom": "2026-08-26",
+  "requestedTo": "2026-12-22",
+  "bytes": 9989,
+  "sha256": "1a6e6b0a844c6c4720c69cfb6dd121fd946a3fcde892c384c4c883077a0209d4",
+  "rawFile": "yahoo-SNAP-2026-08-26-2026-12-22.txt.gz",
+  "contentType": "application/json;charset=utf-8"
+}

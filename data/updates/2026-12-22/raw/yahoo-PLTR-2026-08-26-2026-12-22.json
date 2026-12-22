@@ -1,0 +1,12 @@
+{
+  "provider": "yahoo",
+  "ticker": "PLTR",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/PLTR?period1=1787702400&period2=1797984000&interval=1d&events=splits%2Cdiv&includeAdjustedClose=true",
+  "retrievedAt": "2026-12-22T02:16:19.263Z",
+  "requestedFrom": "2026-08-26",
+  "requestedTo": "2026-12-22",
+  "bytes": 10094,
+  "sha256": "47f39f9d7488dada8a73a562d507865aceb9fc8a240e352c66068c19611e6442",
+  "rawFile": "yahoo-PLTR-2026-08-26-2026-12-22.txt.gz",
+  "contentType": "application/json;charset=utf-8"
+}

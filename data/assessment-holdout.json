@@ -1,6 +1,6 @@
 {
-  "courseVersion": "2026-11-19.2",
-  "rulesVersion": "2026-11-19.v6",
+  "courseVersion": "2026-12-22.1",
+  "rulesVersion": "2026-12-22.v7",
   "method": "sha256('assessment-holdout|' + 종목 코드)의 앞 8자리 ÷ 2^32 < 0.125",
   "note": "이 종목들은 입문 과정에 나오지 않고 새 구간 평가에만 나온다. 데이터 뷰어와 과거 통계에서는 그대로 보인다.",
   "tickers": [

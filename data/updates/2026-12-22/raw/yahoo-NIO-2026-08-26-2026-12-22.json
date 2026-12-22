@@ -1,0 +1,12 @@
+{
+  "provider": "yahoo",
+  "ticker": "NIO",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/NIO?period1=1787702400&period2=1797984000&interval=1d&events=splits%2Cdiv&includeAdjustedClose=true",
+  "retrievedAt": "2026-12-22T02:16:23.462Z",
+  "requestedFrom": "2026-08-26",
+  "requestedTo": "2026-12-22",
+  "bytes": 10193,
+  "sha256": "dfae95051b838a341424c0133355c6a84148f32a7a8b394c1d18143c5667ab30",
+  "rawFile": "yahoo-NIO-2026-08-26-2026-12-22.txt.gz",
+  "contentType": "application/json;charset=utf-8"
+}

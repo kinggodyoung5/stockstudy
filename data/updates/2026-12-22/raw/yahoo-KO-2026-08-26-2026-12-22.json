@@ -1,0 +1,12 @@
+{
+  "provider": "yahoo",
+  "ticker": "KO",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/KO?period1=1787702400&period2=1797984000&interval=1d&events=splits%2Cdiv&includeAdjustedClose=true",
+  "retrievedAt": "2026-12-22T02:16:01.575Z",
+  "requestedFrom": "2026-08-26",
+  "requestedTo": "2026-12-22",
+  "bytes": 10051,
+  "sha256": "a1f52e0f090d7f62cd92b2771c75dba700455fc239d70ec2ff11bf7bdb8f74e5",
+  "rawFile": "yahoo-KO-2026-08-26-2026-12-22.txt.gz",
+  "contentType": "application/json;charset=utf-8"
+}

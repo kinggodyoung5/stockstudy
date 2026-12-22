@@ -1,0 +1,12 @@
+{
+  "provider": "yahoo",
+  "ticker": "NFLX",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/NFLX?period1=1787702400&period2=1797984000&interval=1d&events=splits%2Cdiv&includeAdjustedClose=true",
+  "retrievedAt": "2026-12-22T02:16:00.454Z",
+  "requestedFrom": "2026-08-26",
+  "requestedTo": "2026-12-22",
+  "bytes": 10023,
+  "sha256": "8d39fbbf5cc6acbc605f03dfa453b4ce01e441504c46c09b211225c965c440cb",
+  "rawFile": "yahoo-NFLX-2026-08-26-2026-12-22.txt.gz",
+  "contentType": "application/json;charset=utf-8"
+}

@@ -1,0 +1,12 @@
+{
+  "provider": "naver",
+  "ticker": "078340.KQ",
+  "url": "https://api.finance.naver.com/siseJson.naver?symbol=078340&requestType=1&startTime=20260821&endTime=20261222&timeframe=day",
+  "retrievedAt": "2026-12-22T02:16:28.920Z",
+  "requestedFrom": "2026-08-21",
+  "requestedTo": "2026-12-22",
+  "bytes": 5068,
+  "sha256": "fe1d3f02e0316b6cf58d2364a3192112cf0d0ebca84770b119977f748e37cee8",
+  "rawFile": "naver-078340.KQ-2026-08-21-2026-12-22.txt.gz",
+  "contentType": "application/json;charset=utf-8"
+}

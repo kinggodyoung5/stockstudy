@@ -1,0 +1,12 @@
+{
+  "provider": "naver",
+  "ticker": "328130.KQ",
+  "url": "https://api.finance.naver.com/siseJson.naver?symbol=328130&requestType=1&startTime=20260821&endTime=20261222&timeframe=day",
+  "retrievedAt": "2026-12-22T02:16:36.083Z",
+  "requestedFrom": "2026-08-21",
+  "requestedTo": "2026-12-22",
+  "bytes": 5025,
+  "sha256": "a1c369f6acb36af5125c3b81d93b8d8b334922160a2ed004ba78fa6cbe977f64",
+  "rawFile": "naver-328130.KQ-2026-08-21-2026-12-22.txt.gz",
+  "contentType": "application/json;charset=utf-8"
+}

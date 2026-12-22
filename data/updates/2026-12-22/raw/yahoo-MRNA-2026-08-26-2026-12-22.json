@@ -1,0 +1,12 @@
+{
+  "provider": "yahoo",
+  "ticker": "MRNA",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/MRNA?period1=1787702400&period2=1797984000&interval=1d&events=splits%2Cdiv&includeAdjustedClose=true",
+  "retrievedAt": "2026-12-22T02:16:22.231Z",
+  "requestedFrom": "2026-08-26",
+  "requestedTo": "2026-12-22",
+  "bytes": 9736,
+  "sha256": "9a74d7418821b464e16a3b3ab4d2e1d18e4128d82e7544732e7b002945d9447a",
+  "rawFile": "yahoo-MRNA-2026-08-26-2026-12-22.txt.gz",
+  "contentType": "application/json;charset=utf-8"
+}

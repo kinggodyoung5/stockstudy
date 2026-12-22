@@ -1,0 +1,12 @@
+{
+  "provider": "yahoo",
+  "ticker": "MU",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/MU?period1=1787702400&period2=1797984000&interval=1d&events=splits%2Cdiv&includeAdjustedClose=true",
+  "retrievedAt": "2026-12-22T02:15:59.426Z",
+  "requestedFrom": "2026-08-26",
+  "requestedTo": "2026-12-22",
+  "bytes": 9624,
+  "sha256": "1560d0cb94b5be5862a70de098f7bf0f162484a6b4c2a483a7ac235a5b073d76",
+  "rawFile": "yahoo-MU-2026-08-26-2026-12-22.txt.gz",
+  "contentType": "application/json;charset=utf-8"
+}

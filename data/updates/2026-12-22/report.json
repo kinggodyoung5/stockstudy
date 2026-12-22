@@ -1,0 +1,1385 @@
+{
+ "summary": {
+  "run": "2026-12-22",
+  "until": "2026-12-21",
+  "appended": 163,
+  "unchanged": 1,
+  "stopped": 4,
+  "barsAdded": 4144,
+  "added": 0,
+  "addedQuarantined": 0
+ },
+ "run": "2026-12-22",
+ "until": "2026-12-21",
+ "appended": [
+  {
+   "ticker": "005930.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 22,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "000660.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 22,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "005380.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 20,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "000270.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 23,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "068270.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 16,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "012330.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 20,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "028260.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 21,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "066570.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 23,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "009150.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 23,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "105560.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 22,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "055550.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 20,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "316140.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 18,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "017670.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 21,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "030200.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 21,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "010950.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 21,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "010130.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 21,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "034020.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 22,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "042700.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 22,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "035420.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 22,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "035720.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 22,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "051910.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 20,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "006400.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 20,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "373220.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 23,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "096770.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 23,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "015760.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 19,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "011200.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 20,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "003670.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 22,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "302440.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 21,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "251270.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 21,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "018260.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 20,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "086520.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 20,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "263750.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 22,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "293490.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 21,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "112040.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 21,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "041510.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 20,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "058470.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 22,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "240810.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 18,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "137310.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 20,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "AAPL",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "MSFT",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "NVDA",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "GOOGL",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "AMZN",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "META",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "TSLA",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "AMD",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "MU",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "QCOM",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "NFLX",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "JNJ",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "KO",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "XOM",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "INTC",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "BA",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "DIS",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "PYPL",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "NKE",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "PFE",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "SBUX",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "T",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "F",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "ZM",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "SNAP",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "IBM",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "WMT",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "JPM",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "BAC",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "C",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "CSCO",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "ORCL",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "VZ",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "CVS",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "UBER",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "LYFT",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "PLTR",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "MRNA",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "BABA",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "NIO",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 21
+  },
+  {
+   "ticker": "035900.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 20,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "122870.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 21,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "067160.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 21,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "095660.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 22,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "194480.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 21,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "078340.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 19,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "063080.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 23,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "042000.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 14,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "060250.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 23,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "214150.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 22,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "214450.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 18,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "145020.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 20,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "328130.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 23,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "141080.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 21,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "237690.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 19,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "086900.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 23,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "214370.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 19,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "039030.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 21,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "036930.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 23,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "084370.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 22,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "095610.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 22,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "104830.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 23,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "131970.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 22,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "178320.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 23,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "032500.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 21,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "046890.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 23,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "277810.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 20,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "348370.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-09",
+   "added": 15,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 15,
+   "nonTradingRemoved": 8
+  },
+  {
+   "ticker": "065350.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 22,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "200130.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 21,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "018290.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 19,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "042660.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 21,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "010140.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 23,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "009540.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 22,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "012450.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 22,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "079550.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 23,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "064350.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 21,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "272210.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 22,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "000720.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 21,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "047040.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 23,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "139480.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 20,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "069960.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 20,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "008770.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 21,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "021240.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 20,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "271560.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 22,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "097950.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 23,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "011170.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 20,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "034220.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 18,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "036570.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 23,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "161390.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 18,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "005490.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 21,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "032830.KS",
+   "from": "2026-08-31",
+   "to": "2026-12-21",
+   "added": 77,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 62,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "086790.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 22,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "003550.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 20,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "034730.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 22,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "000810.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 19,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "033780.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 21,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "090430.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 21,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "051900.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 20,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "004020.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 22,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "011780.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 23,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "000100.KS",
+   "from": "2026-08-31",
+   "to": "2026-12-21",
+   "added": 77,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 65,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "128940.KS",
+   "from": "2026-08-31",
+   "to": "2026-12-21",
+   "added": 77,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 60,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "023530.KS",
+   "from": "2026-08-31",
+   "to": "2026-12-21",
+   "added": 77,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 61,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "004170.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 20,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "006800.KS",
+   "from": "2026-08-31",
+   "to": "2026-12-21",
+   "added": 77,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 61,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "024110.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 21,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "001040.KS",
+   "from": "2026-08-31",
+   "to": "2026-12-21",
+   "added": 77,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 63,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "267250.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 22,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "352820.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 23,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "259960.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 21,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "323410.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 20,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "377300.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 22,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "361610.KS",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 23,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "028300.KQ",
+   "from": "2026-08-31",
+   "to": "2026-12-21",
+   "added": 77,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 63,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "253450.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 20,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "357780.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 19,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "039200.KQ",
+   "from": "2026-08-31",
+   "to": "2026-12-21",
+   "added": 77,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 60,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "035760.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 20,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "000250.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 23,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "067310.KQ",
+   "from": "2026-08-31",
+   "to": "2026-12-21",
+   "added": 77,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 64,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "222800.KQ",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 23,
+   "policy": "naver-official-close-v2",
+   "yahooCloseDiffers": 21,
+   "nonTradingRemoved": 0
+  },
+  {
+   "ticker": "^KS11",
+   "from": "2026-11-19",
+   "to": "2026-12-18",
+   "added": 22
+  },
+  {
+   "ticker": "^GSPC",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 22
+  },
+  {
+   "ticker": "^IXIC",
+   "from": "2026-11-19",
+   "to": "2026-12-21",
+   "added": 22
+  }
+ ],
+ "unchanged": [
+  "073640.KQ"
+ ],
+ "stopped": [
+  {
+   "ticker": "207940.KS",
+   "name": "삼성바이오로직스",
+   "baseTo": "2026-08-28",
+   "reason": "겹치는 기존 봉이 Naver 응답과 다름 (2026-07-02). 과거 조정이 바뀌었거나 저장값이 공식 종가와 다름"
+  },
+  {
+   "ticker": "247540.KQ",
+   "name": "에코프로비엠",
+   "baseTo": "2026-08-28",
+   "reason": "겹치는 기존 봉이 Naver 응답과 다름 (2026-07-02). 과거 조정이 바뀌었거나 저장값이 공식 종가와 다름"
+  },
+  {
+   "ticker": "196170.KQ",
+   "name": "알테오젠",
+   "baseTo": "2026-08-28",
+   "reason": "겹치는 구간 뒤 분할 2026-08-05: 과거 가격 전체가 바뀌므로 사람이 판단"
+  },
+  {
+   "ticker": "^KQ11",
+   "name": "코스닥",
+   "baseTo": "2026-08-28",
+   "reason": "겹치는 기존 봉 2026-08-28 가격이 새 응답과 다름. 과거 조정이 바뀌었을 수 있음"
+  }
+ ],
+ "added": [],
+ "addedQuarantined": []
+}

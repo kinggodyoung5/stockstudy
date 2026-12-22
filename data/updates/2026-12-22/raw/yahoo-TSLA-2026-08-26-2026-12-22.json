@@ -1,0 +1,12 @@
+{
+  "provider": "yahoo",
+  "ticker": "TSLA",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?period1=1787702400&period2=1797984000&interval=1d&events=splits%2Cdiv&includeAdjustedClose=true",
+  "retrievedAt": "2026-12-22T02:15:58.377Z",
+  "requestedFrom": "2026-08-26",
+  "requestedTo": "2026-12-22",
+  "bytes": 9932,
+  "sha256": "e0af35956d9e97cee50815afb55f7ba43e712f8475a3e9a93b95abadc86aa38f",
+  "rawFile": "yahoo-TSLA-2026-08-26-2026-12-22.txt.gz",
+  "contentType": "application/json;charset=utf-8"
+}

@@ -1,0 +1,12 @@
+{
+  "provider": "naver",
+  "ticker": "006400.KS",
+  "url": "https://api.finance.naver.com/siseJson.naver?symbol=006400&requestType=1&startTime=20260821&endTime=20261222&timeframe=day",
+  "retrievedAt": "2026-12-22T02:15:39.990Z",
+  "requestedFrom": "2026-08-21",
+  "requestedTo": "2026-12-22",
+  "bytes": 5473,
+  "sha256": "c103fd7745e88eec794fa0e2e8d42a990361d89deba61426722605d2fd579d84",
+  "rawFile": "naver-006400.KS-2026-08-21-2026-12-22.txt.gz",
+  "contentType": "application/json;charset=utf-8"
+}

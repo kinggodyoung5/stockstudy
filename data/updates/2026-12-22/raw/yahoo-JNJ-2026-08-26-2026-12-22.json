@@ -1,0 +1,12 @@
+{
+  "provider": "yahoo",
+  "ticker": "JNJ",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/JNJ?period1=1787702400&period2=1797984000&interval=1d&events=splits%2Cdiv&includeAdjustedClose=true",
+  "retrievedAt": "2026-12-22T02:16:01.011Z",
+  "requestedFrom": "2026-08-26",
+  "requestedTo": "2026-12-22",
+  "bytes": 9988,
+  "sha256": "fb5c3657d79fc6e723d763842d9bada378f8f742cef0406b0247c434d8a52f47",
+  "rawFile": "yahoo-JNJ-2026-08-26-2026-12-22.txt.gz",
+  "contentType": "application/json;charset=utf-8"
+}

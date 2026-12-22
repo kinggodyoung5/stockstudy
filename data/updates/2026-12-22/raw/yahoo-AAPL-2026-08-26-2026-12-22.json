@@ -1,0 +1,12 @@
+{
+  "provider": "yahoo",
+  "ticker": "AAPL",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1787702400&period2=1797984000&interval=1d&events=splits%2Cdiv&includeAdjustedClose=true",
+  "retrievedAt": "2026-12-22T02:15:55.254Z",
+  "requestedFrom": "2026-08-26",
+  "requestedTo": "2026-12-22",
+  "bytes": 10071,
+  "sha256": "702dd9df56cf96add9ca131fcf753a4b6bad11a0396b113daa5ce4027daadff0",
+  "rawFile": "yahoo-AAPL-2026-08-26-2026-12-22.txt.gz",
+  "contentType": "application/json;charset=utf-8"
+}

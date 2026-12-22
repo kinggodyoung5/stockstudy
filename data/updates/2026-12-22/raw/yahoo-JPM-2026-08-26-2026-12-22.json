@@ -1,0 +1,12 @@
+{
+  "provider": "yahoo",
+  "ticker": "JPM",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/JPM?period1=1787702400&period2=1797984000&interval=1d&events=splits%2Cdiv&includeAdjustedClose=true",
+  "retrievedAt": "2026-12-22T02:16:09.902Z",
+  "requestedFrom": "2026-08-26",
+  "requestedTo": "2026-12-22",
+  "bytes": 9815,
+  "sha256": "9c2e52b72d33d84fa4bba8f67c2e5bd76ce48563bb1d56e52071e538d6cf8c2b",
+  "rawFile": "yahoo-JPM-2026-08-26-2026-12-22.txt.gz",
+  "contentType": "application/json;charset=utf-8"
+}

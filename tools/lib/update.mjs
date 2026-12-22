@@ -4,7 +4,7 @@
  * 덧붙이기(appendStock):
  *   - 저장된 마지막 날 이후, until 까지의 봉만 더한다. 진행 중일 수 있는 오늘 봉은 until 로 막는다.
  *   - 먼저 겹치는 기존 40봉을 새 응답으로 다시 만들어 저장된 값과 같은지 본다. 다르면 과거 가격이 바뀐 것(분할·권리락 등)이라 멈춘다.
- *   - 국내 종목은 2026-09-23 복구와 같은 recoverStock() 으로 Yahoo·Naver 를 대조한다. 새 구간에 출처 문제가 하나라도 있으면 덧붙이지 않는다.
+ *   - 국내 종목은 Naver(거래소 공식 종가) 값을 쓰고 Yahoo 는 대조에만 쓴다(appendKR, 2026-12-22 부터). 하나라도 어긋나면 덧붙이지 않는다.
  *   - 미국 종목·지수는 두 번째 공급자가 없어 Yahoo 하나로 받는다. 겹치는 봉 비교와 봉 정합성 검사만 한다.
  * 종목 추가(newStock):
  *   - 국내: Yahoo 봉을 원본으로 두고 recoverStock() 으로 대조한 결과를 쓴다. 미국: Yahoo 봉을 그대로 쓴다.
@@ -65,20 +65,7 @@ export function appendStock(base, yahoo, naver, until) {
   const splits = yahoo.splits.filter((s) => s.date > from);
   if (splits.length) return { status: 'stop', reason: `겹치는 구간 뒤 분할 ${splits.map((s) => s.date).join(', ')}: 과거 가격 전체가 바뀌므로 사람이 판단`, added: [] };
   const ys = yahoo.candles.filter((c) => c.date >= from && c.date <= until);
-  if (base.market === 'KR' && base.type === 'stock') {
-    const ns = naver.filter((c) => c.date >= from && c.date <= until);
-    const original = { ...base, candles: [...overlap, ...ys.filter((c) => c.date > last).map((c) => roundCandle(c, 0))] };
-    const r = recoverStock(original, { candles: ys, splits: [] }, ns);
-    const got = r.candidate.candles, old = got.filter((c) => c.date <= last), added = got.filter((c) => c.date > last);
-    if (old.length !== overlap.length || old.some((c, k) => !sameRow(c, overlap[k]))) {
-      const k = old.findIndex((c, j) => !overlap[j] || !sameRow(c, overlap[j]));
-      return { status: 'stop', reason: `겹치는 기존 봉이 새 응답과 다름 (${(old[k] || overlap[k] || {}).date || '개수'}). 과거 조정이 바뀌었을 수 있음`, added: [] };
-    }
-    const concerns = r.afterQuality.sourceConcerns.filter((c) => c.date > last), issues = r.afterQuality.issues.filter((c) => c.date > last);
-    if (concerns.length || issues.length) return { status: 'stop', reason: `새 구간 대조 실패: ${[...concerns.map((c) => `${c.date} ${c.reason}`), ...issues.map((c) => `${c.date} ${c.reasons.join('/')}`)].slice(0, 3).join('; ')}`, added: [] };
-    return { status: added.length ? 'ok' : 'none', added,
-      detail: { corrections: r.corrections.filter((c) => c.date > last).length, nonTradingRemoved: r.removedNonTrading.filter((c) => c.date > last).length } };
-  }
+  if (base.market === 'KR' && base.type === 'stock') return appendKR(base, ys, naver, until);
   // 미국 종목·지수, 국내 지수: Yahoo 하나
   const d = digitsOf(base.candles), ym = new Map(ys.map((c) => [c.date, roundCandle(c, d)]));
   for (const c of overlap) {
@@ -92,15 +79,62 @@ export function appendStock(base, yahoo, naver, until) {
   return { status: added.length ? 'ok' : 'none', added, detail: {} };
 }
 
-/** 종목 추가. 반환: { stock(펼친 형태), quality, detail } */
-export function newStock(meta, yahoo, naver, until) {
+/**
+ * 국내 종목 덧붙이기 (KR_APPEND_POLICY). 2026-09 부터 Yahoo 의 국내 종가가 거래소 공식 종가(Naver)와 다른 날이 많아졌다
+ * (2026-10 이후 약 92%). 그래서 새 봉은 Naver 값을 쓰고 Yahoo 는 대조에만 쓴다.
+ *   1. 겹치는 기존 40봉이 Naver 응답과 네 가격·거래량까지 같아야 한다. 같으면 그 뒤로 과거 조정(분할·권리락 등)이 없었다는 뜻이다.
+ *   2. 새 봉마다 Yahoo 와 거래량, 그리고 시가·고가·저가 중 하나 이상이 맞아야 한다. 어긋나면 그 종목은 덧붙이지 않는다.
+ *      Yahoo 는 요즘 고가·저가·종가도 자주 어긋난다. 거래량 일치와 1번의 겹치는 봉 일치로 같은 날·같은 단위임을 확인한다.
+ *   3. 두 공급자 모두 거래량 0인 봉(무거래·거래정지)은 넣지 않는다.
+ */
+export const KR_APPEND_POLICY = 'naver-official-close-v2';
+const priceNear = (a, b) => Math.abs(a - b) <= Math.max(2, Math.abs(a) * 0.0001);
+const volumeNear = (a, b) => Math.abs(a - b) <= Math.max(2, Math.abs(a) * 0.001);
+function appendKR(base, ys, naver, until) {
+  const last = base.candles.at(-1).date, overlap = base.candles.slice(-OVERLAP);
+  const nm = new Map(), ym = new Map(ys.map((c) => [c.date, c]));
+  for (const c of naver) { if (nm.has(c.date)) return { status: 'stop', reason: 'Naver 날짜 중복: ' + c.date, added: [] }; nm.set(c.date, c); }
+  for (const c of overlap) {
+    const n = nm.get(c.date);
+    if (!n) return { status: 'stop', reason: `겹치는 기존 봉 ${c.date} 이 Naver 응답에 없음`, added: [] };
+    if (!sameRow(c, n)) return { status: 'stop', reason: `겹치는 기존 봉이 Naver 응답과 다름 (${c.date}). 과거 조정이 바뀌었거나 저장값이 공식 종가와 다름`, added: [] };
+  }
+  const added = [];
+  let closeDiff = 0, nonTrading = 0;
+  const dates = [...new Set([...naver.map((c) => c.date), ...ys.filter((c) => c.volume > 0).map((c) => c.date)])].filter((d) => d > last && d <= until).sort();
+  for (const d of dates) {
+    const n = nm.get(d), y = ym.get(d);
+    if (!n) return { status: 'stop', reason: `${d}: Yahoo 에는 거래가 있는데 Naver 응답에 없음`, added: [] };
+    if (n.volume === 0 && (!y || y.volume === 0)) { nonTrading++; continue; }
+    if (candleProblems(n).length || !(n.volume > 0)) return { status: 'stop', reason: `${d}: Naver 봉 정합성 오류`, added: [] };
+    if (!y) return { status: 'stop', reason: `${d}: Naver 에는 있는데 Yahoo 응답에 없음`, added: [] };
+    const match = PRICE.slice(0, 3).filter((k) => priceNear(y[k], n[k])).length;
+    if (match < 1 || !volumeNear(y.volume, n.volume)) return { status: 'stop', reason: `${d}: 두 공급자 대조 실패 (시가·고가·저가 일치 ${match}개, 거래량 ${y.volume} · ${n.volume})`, added: [] };
+    if (Math.round(y.close) !== n.close) closeDiff++;
+    added.push({ date: d, open: n.open, high: n.high, low: n.low, close: n.close, volume: n.volume });
+  }
+  return { status: added.length ? 'ok' : 'none', added, detail: { policy: KR_APPEND_POLICY, yahooCloseDiffers: closeDiff, nonTradingRemoved: nonTrading } };
+}
+
+/**
+ * 종목 추가. 반환: { stock(펼친 형태), quality, detail }
+ * 국내: recoverTo 까지는 복구와 같은 recoverStock() 으로 대조하고, 그 뒤는 덧붙이기와 같은 규칙(appendKR)으로 잇는다.
+ */
+export function newStock(meta, yahoo, naver, until, recoverTo = until) {
   const ys = yahoo.candles.filter((c) => c.date <= until);
   if (!ys.length) throw new Error('자료 없음: ' + meta.ticker);
   if (meta.market === 'KR') {
-    const original = { ...meta, candles: ys.map((c) => roundCandle(c, 0)) };
-    const r = recoverStock(original, { candles: ys, splits: yahoo.splits }, naver.filter((c) => c.date <= until));
-    return { stock: r.candidate, quality: r.afterQuality,
-      detail: { corrections: r.corrections.length, nonTradingRemoved: r.removedNonTrading.length, sourceConcerns: r.afterQuality.sourceConcerns.length } };
+    const early = ys.filter((c) => c.date <= recoverTo);
+    const original = { ...meta, candles: early.map((c) => roundCandle(c, 0)) };
+    const r = recoverStock(original, { candles: early, splits: yahoo.splits.filter((s) => s.date <= recoverTo) }, naver.filter((c) => c.date <= recoverTo));
+    let stock = r.candidate, quality = r.afterQuality, tail = null;
+    if (recoverTo < until && quality.eligible) {
+      tail = appendStock(expandStock(stock), { candles: ys, splits: yahoo.splits }, naver, until);
+      if (tail.status === 'ok') { stock = { ...stock, candles: [...stock.candles, ...tail.added] }; quality = inspectStock(stock); }
+    }
+    return { stock, quality,
+      detail: { corrections: r.corrections.length, nonTradingRemoved: r.removedNonTrading.length, sourceConcerns: r.afterQuality.sourceConcerns.length,
+        ...(tail ? { recoveredTo: recoverTo, tail: tail.status === 'stop' ? `덧붙이지 않음: ${tail.reason}` : `${tail.added.length}봉 (Naver 공식 종가)` } : {}) } };
   }
   const d = digitsFor('US', ys), stock = { ...meta, candles: ys.map((c) => roundCandle(c, d)) };
   return { stock, quality: inspectStock(stock), detail: { digits: d } };

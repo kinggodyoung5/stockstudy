@@ -1,0 +1,12 @@
+{
+  "provider": "yahoo",
+  "ticker": "ZM",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/ZM?period1=1787702400&period2=1797984000&interval=1d&events=splits%2Cdiv&includeAdjustedClose=true",
+  "retrievedAt": "2026-12-22T02:16:07.693Z",
+  "requestedFrom": "2026-08-26",
+  "requestedTo": "2026-12-22",
+  "bytes": 9815,
+  "sha256": "fc1b9801570f9616b0d2c55c88d2b0eba01b00a940ad0440311c9e1f23c8d66d",
+  "rawFile": "yahoo-ZM-2026-08-26-2026-12-22.txt.gz",
+  "contentType": "application/json;charset=utf-8"
+}
